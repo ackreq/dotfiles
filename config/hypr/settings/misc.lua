@@ -4,6 +4,7 @@ hl.config({
         disable_splash_rendering = true,
         force_default_wallpaper = false,
         disable_hyprland_logo   = true,
+        focus_on_activate = true,
     },
 
     ecosystem = {
